@@ -1,0 +1,68 @@
+# Amino Fuel Labs
+
+> Premium research peptides with 99%+ purity, third-party HPLC/MS tested. US-based, same-day dispatch. For laboratory research use only.
+
+Amino Fuel Labs supplies high-purity research peptides for licensed researchers and laboratories. Every batch ships with a Certificate of Analysis (COA) from independent third-party labs. Products are not for human consumption.
+
+## Key Pages
+
+- [Home](/): Product catalog, featured peptides, and brand overview.
+- [Research Peptides](/research-peptides): Full catalog of available research peptides.
+- [Lab Reports](/lab-reports): Third-party HPLC and mass spectrometry COAs for every batch.
+- [Certificates of Analysis](/coa): Per-product COA index.
+- [Peptide Information](/peptide-info): Mechanism, research background, and handling notes.
+- [About](/about): Company mission, sourcing, and quality standards.
+- [FAQ](/faq): Shipping, payment, storage, and research-use questions.
+- [Blog](/blog): Research articles, peptide comparisons, and handling guides.
+
+## Featured Peptide Pages
+
+- [BPC-157](/buy/bpc-157): Healing and recovery research peptide.
+- [TB-500](/buy/tb-500): Thymosin Beta-4 fragment for tissue repair research.
+- [Retatrutide](/buy/retatrutide): Triple agonist (GLP-1/GIP/glucagon) metabolic research.
+- [Tirzepatide](/buy/tirzepatide): Dual GLP-1/GIP agonist metabolic research.
+- [GHK-Cu](/buy/ghk-cu): Copper peptide for skin and anti-aging research.
+- [AOD-9604](/buy/aod-9604): Fat metabolism research fragment.
+- [NAD+](/buy/nad-plus): Longevity and mitochondrial research.
+- [5-Amino-1MQ](/buy/5-amino-1mq): NNMT inhibitor metabolic research.
+
+## Featured Research Articles
+
+- [BPC-157 Complete Guide](/blog/what-is-bpc-157-complete-guide): Mechanism, research applications, and handling.
+- [TB-500 Research Overview](/blog/tb-500-thymosin-beta-4-research-overview): Tissue repair and angiogenesis research.
+- [Retatrutide Triple Agonist Guide](/retatrutide-research-guide): GLP-1/GIP/glucagon mechanism.
+- [Tirzepatide Dual Agonist Research](/blog/tirzepatide-dual-agonist-glp1-gip-research): Mechanism and comparisons.
+- [Peptide Purity Testing](/blog/peptide-purity-testing-hplc-mass-spec): How HPLC and MS verify peptide quality.
+- [Peptide Storage Best Practices](/blog/peptide-storage-handling-best-practices): Reconstitution, refrigeration, and stability.
+
+## Optional
+
+- [Terms](/terms): Terms of service.
+- [Disclaimer](/disclaimer): Research-use-only disclaimer.
+- [Sitemap](/sitemap.xml): Full machine-readable site index.
+- [Robots](/robots.txt): Crawler directives.
+
+## Quality Assurance
+
+- Every peptide third-party lab tested by independent HPLC and Mass Spectrometry analysis.
+- Certificate of Analysis (COA) included with every order.
+- 99%+ purity verified per batch.
+- Manufactured in ISO-compliant facilities.
+- US-based shipping, same-day dispatch on orders placed before the daily cutoff.
+- Temperature-stable shipping; reconstitution and storage guides provided.
+
+## Policies
+
+- Shipping & free-shipping threshold: /faq
+- Returns & quality guarantee: /faq
+- Research-use-only disclaimer: /disclaimer
+- Terms of service: /terms
+- Contact: info@aminofuellabs.com — https://www.aminofuellabs.com/contact
+
+## Structured Data Available
+
+- Organization, WebSite (with SearchAction), and BreadcrumbList schema sitewide.
+- Product schema on every peptide page (price, SKU, brand, aggregateRating, COA reference).
+- Article schema on every blog post.
+- FAQPage schema on FAQ and product landing pages.
+- ItemList schema on the full peptide catalog at /research-peptides.

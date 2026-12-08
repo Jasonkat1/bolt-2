@@ -1,0 +1,12 @@
+
+- Internal /buy/<catalog-slug> links are rewritten to /peptides/<slug> at render time (src/utils/canonicalProductHref.ts, used by the shared Link and article text) — keeps internal links on canonicals without editing content.
+- Keep resting image transforms and fixed animation staggers in shared CSS; apply inline image transforms only during interaction or for caller overrides — avoids repeated inline styles without sacrificing zoom behavior.
+- App 301/308 redirects carry the request query string onto the destination (preserveRedirectQuery in src/server.ts) — keeps utm/gclid tracking through legacy URLs.
+- Keep reconstitution-guide additions in the existing page and link supplies through the catalog when they lack dedicated routes — avoids duplicate editorial pages and broken product links.
+- External article service (GrandRanker) posts to TanStack server route /api/public/articles-webhook (X-API-Key = GRANDRANKER_SECRET); articles upsert into blog_posts keyed on external_id and merge into /blog alongside static posts — why: blog_posts is the existing public-readable article table and new endpoints are server routes, not Edge Functions.
+- Apply public editorial availability in shared registries and Cloud article reads, and return 410 for retired topic URLs before redirects — prevents removed content reappearing through feeds or legacy aliases without changing active product canonicals.
+- Contact uses a dedicated support page rather than rendering the homepage — keeps its self-canonical content distinct and contact details accessible.
+- SEO guide sections may include a structured contextualLink rendered by SEOLandingPage; move the matching product-list link instead of duplicating it, to keep editorial links contextual and crawlable.
+- SEOLandingPage renders its route loader's page data rather than looking up the current global pathname; navigation can change that pathname while the outgoing guide is still mounted.
+- Product search and social descriptions use the shared productDescriptionUpdate catalog map for canonical and alias heads; keep non-peptide classifications explicit so approved style changes cannot be bypassed by stale per-page copy.
+- Unfinished-cart tracking: carts snapshot to abandoned_carts via public server fns keyed by a random browser cart id (src/lib/cartTracking*); admins read it at /admin/abandoned-carts — why: carts otherwise live only in localStorage.

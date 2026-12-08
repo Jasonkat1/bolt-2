@@ -1,0 +1,1 @@
+UPDATE public.products SET price = price - 5 WHERE id NOT IN (12,13,39,15,38,33,998,999);

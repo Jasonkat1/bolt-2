@@ -1,0 +1,1 @@
+UPDATE public.products SET price = 69.99 WHERE id = 10;

@@ -1,0 +1,1 @@
+GRANT INSERT ON public.checkout_emails TO anon;

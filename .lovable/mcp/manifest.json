@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "sdk_version": "0.28.0",
+  "path": "/mcp",
+  "auth": {
+    "type": "oauth",
+    "issuer": "https://fxyexvrqtfddggarnlwf.supabase.co/auth/v1",
+    "accepted_audiences": [
+      "authenticated"
+    ]
+  },
+  "mcp": {
+    "server": {
+      "name": "amino-fuel-labs-56",
+      "version": "0.1.0",
+      "title": "Amino Fuel Labs (56)"
+    },
+    "tools": [
+      {
+        "name": "search_products",
+        "title": "Search research peptides",
+        "description": "Search the Amino Fuel Labs research peptide catalog by name, category, or keyword. Returns name, strength, price, purity and stock status.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "maxLength": 120,
+              "description": "Free-text search on product name (e.g. 'retatrutide')."
+            },
+            "category": {
+              "type": "string",
+              "maxLength": 80,
+              "description": "Filter by product category."
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 20,
+              "description": "Maximum number of products to return."
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "get_product",
+        "title": "Get product details",
+        "description": "Get full detail for one research peptide: description, research overview, applications, purity, molecular data, price and COA link.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "slug": {
+              "type": "string",
+              "maxLength": 120,
+              "description": "Landing page slug, e.g. 'retatrutide'."
+            },
+            "name": {
+              "type": "string",
+              "maxLength": 120,
+              "description": "Product name, used when no slug is given."
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "check_promo_code",
+        "title": "Check a promo code",
+        "description": "Check whether an Amino Fuel Labs promo code is valid and what discount it applies. Promo codes do not stack",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 40,
+              "description": "Promo code to check, e.g. 'FUEL10'."
+            },
+            "subtotal": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Optional order subtotal in USD to preview the discount."
+            }
+          },
+          "required": [
+            "code"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "list_my_orders",
+        "title": "List my orders",
+        "description": "List the signed-in customer's Amino Fuel Labs orders with status, totals, promo code and order number.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 10,
+              "description": "Maximum number of orders to return."
+            },
+            "status": {
+              "type": "string",
+              "maxLength": 40,
+              "description": "Optional status filter, e.g. 'pending' or 'shipped'."
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "get_order",
+        "title": "Get order detail",
+        "description": "Get one of the signed-in customer's orders by order number, including the line items, pricing breakdown and status.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "order_number": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60,
+              "description": "The order number, e.g. 'AFL-1042'."
+            }
+          },
+          "required": [
+            "order_number"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}

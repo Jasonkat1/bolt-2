@@ -1,0 +1,13 @@
+-- Lock down SECURITY DEFINER functions from public/anon/authenticated where not needed.
+
+REVOKE ALL ON FUNCTION public.has_role(uuid, public.app_role) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION public.has_role(uuid, public.app_role) TO authenticated, service_role;
+
+REVOKE ALL ON FUNCTION public.generate_order_number() FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.generate_order_number() TO service_role;
+
+REVOKE ALL ON FUNCTION public.update_updated_at_column() FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.update_updated_at_column() TO service_role;
+
+REVOKE ALL ON FUNCTION public.handle_new_user() FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.handle_new_user() TO service_role;

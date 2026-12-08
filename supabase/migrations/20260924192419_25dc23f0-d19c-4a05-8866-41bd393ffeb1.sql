@@ -1,0 +1,1 @@
+UPDATE public.products SET price = 37.99 WHERE id = 999; UPDATE public.products SET price = 25.00 WHERE id = 998;

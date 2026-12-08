@@ -1,0 +1,1 @@
+UPDATE public.products SET name = 'HGH Gentropin 210IU (7 Vials)', price = 600.00, updated_at = now() WHERE id = 33;

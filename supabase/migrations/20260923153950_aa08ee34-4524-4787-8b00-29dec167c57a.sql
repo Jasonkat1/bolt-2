@@ -1,0 +1,1 @@
+UPDATE public.products SET price = 600.00, updated_at = now() WHERE id = 33;

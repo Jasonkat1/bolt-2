@@ -1,0 +1,1 @@
+DELETE FROM public.reviews WHERE id IN ('48a93017-45a6-4f11-9590-afcd85985f7c','ac01b311-12b9-4453-8f12-b1674790ff73','51e7cf62-8850-4dce-a0b6-c5011610f8fb','40e06eb3-626b-4608-b1b3-4b9f3bbfa0f6','6eef9024-c058-4dc5-a9a4-d7a9e88c174f');

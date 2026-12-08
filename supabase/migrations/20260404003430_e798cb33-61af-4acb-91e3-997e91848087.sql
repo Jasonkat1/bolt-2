@@ -1,0 +1,1 @@
+UPDATE public.products SET price = 34.99 WHERE name LIKE 'Starter Kit%';

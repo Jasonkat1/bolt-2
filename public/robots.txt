@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /profile
+Disallow: /auth
+Disallow: /login
+Disallow: /orders
+Disallow: /admin
+
+Sitemap: https://www.aminofuellabs.com/sitemap.xml

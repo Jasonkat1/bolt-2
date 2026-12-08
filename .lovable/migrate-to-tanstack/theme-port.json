@@ -1,0 +1,23 @@
+{
+  "customizations": [
+    { "token": "--background/--foreground/--card/--popover/--primary/--secondary/--accent/--muted/--destructive/--border/--input/--ring HSL palette (13 core tokens)", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "--radius: 0.5rem", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "--glow-cyan", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "--gradient-text", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "--font-display / --font-body (Bebas Neue, Inter)", "source": "src/index.css + tailwind.config.ts", "reappliedIn": "src/styles.css" },
+    { "token": "neon.cyan / neon.lime / neon.magenta color scale", "source": "tailwind.config.ts", "reappliedIn": "src/styles.css" },
+    { "token": "keyframes+animations: accordion-down, accordion-up, pulse-glow, float, shimmer, scroll-x, flash-glow, flash-glow-lime", "source": "tailwind.config.ts", "reappliedIn": "src/styles.css" },
+    { "token": "bg-gradient-radial / bg-hero-pattern backgroundImage utilities", "source": "tailwind.config.ts", "reappliedIn": "src/styles.css" },
+    { "token": "container config (center, 2rem padding, 2xl 1400px)", "source": "tailwind.config.ts", "reappliedIn": "src/styles.css" },
+    { "token": "@font-face Bebas Neue + Inter self-hosted", "source": "index.html critical CSS", "reappliedIn": "src/styles.css" },
+    { "token": "age-gate-open scroll lock", "source": "index.html critical CSS", "reappliedIn": "src/styles.css" },
+    { "token": "global layout hardening (overflow-x, product-grid, hero-section, homepage-section)", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "3D text effect components (.text-3d*, .text-gradient, .glow-cyan)", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "utility classes (.text-balance, .perspective-800, .product-3d*, .content-visibility-auto, .gpu-accelerated, .scroll-contain, .contain-content, .safe-top, .safe-bottom)", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "page-specific override layers (COA header, related-products, blog-grid, wholesale forms, shop dropdown, header nav, age-verify title)", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "desktop bold font-weight media query", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "global white text enforcement with gradient preservation", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "wide desktop landscape layout media queries (1024px/1536px)", "source": "src/index.css", "reappliedIn": "src/styles.css" },
+    { "token": "@tailwindcss/typography plugin", "source": "tailwind.config.ts deps", "reappliedIn": "src/styles.css" }
+  ]
+}

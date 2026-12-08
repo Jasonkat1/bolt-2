@@ -1,0 +1,1 @@
+UPDATE public.reviews SET product_name = 'Dihexa 10mg, SS-31 (Elamipretide) 10mg, Selank 10mg Stack' WHERE id = '4a601c88-f3c7-4295-ba37-c7a830fbfb38';

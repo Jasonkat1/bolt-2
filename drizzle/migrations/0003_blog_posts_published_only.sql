@@ -1,0 +1,2 @@
+DROP POLICY IF EXISTS "Blog posts are publicly readable" ON public.blog_posts;
+CREATE POLICY "Published blog posts are publicly readable" ON public.blog_posts FOR SELECT TO anon, authenticated USING (status = 'published');

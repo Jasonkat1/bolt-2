@@ -1,0 +1,136 @@
+{
+  "functions": [
+    {
+      "name": "abandoned-checkout-recovery",
+      "classification": "cron target",
+      "signal": "scheduled via pg_cron (job created by run_sql; sql migration hit)",
+      "outcome": "left"
+    },
+    {
+      "name": "admin-export-phones",
+      "classification": "internal-only",
+      "signal": "called only from src/pages/admin/PhoneExport.tsx",
+      "outcome": "migrated"
+    },
+    {
+      "name": "chat",
+      "classification": "internal-only",
+      "signal": "called only from src/components/AIChatbot.tsx; migrated to src/routes/api/chat.ts",
+      "outcome": "migrated"
+    },
+    {
+      "name": "create-order",
+      "classification": "internal-only (shared pricing infra)",
+      "signal": "promo tables kept in sync with create-payment, which has an external cron caller; splitting checkout math across runtimes is a consistency risk",
+      "outcome": "left"
+    },
+    {
+      "name": "create-payment",
+      "classification": "external caller",
+      "signal": "called by promo-code-health cron function",
+      "outcome": "left"
+    },
+    {
+      "name": "email-activity-report",
+      "classification": "cron target",
+      "signal": "referenced in supabase migration SQL",
+      "outcome": "left"
+    },
+    {
+      "name": "indexnow-submit",
+      "classification": "external caller",
+      "signal": "called by site-health-check function",
+      "outcome": "left"
+    },
+    {
+      "name": "mail-dns-verify",
+      "classification": "unknown",
+      "signal": "no internal call sites \u2014 URL treated as load-bearing",
+      "outcome": "left"
+    },
+    {
+      "name": "mcp",
+      "classification": "MCP server",
+      "signal": "JSON-RPC handler, fixed URL",
+      "outcome": "left"
+    },
+    {
+      "name": "order-health-scan",
+      "classification": "cron/ops target",
+      "signal": "manually and cron-invoked ops scanner sharing checkout math",
+      "outcome": "left"
+    },
+    {
+      "name": "prerender",
+      "classification": "unknown/standalone",
+      "signal": "standalone crawler snapshot endpoint, fixed URL",
+      "outcome": "left"
+    },
+    {
+      "name": "process-reminders",
+      "classification": "cron target",
+      "signal": "scheduled reminder processor",
+      "outcome": "left"
+    },
+    {
+      "name": "promo-code-health",
+      "classification": "cron target",
+      "signal": "daily promo/checkout math health check",
+      "outcome": "left"
+    },
+    {
+      "name": "resend-webhook",
+      "classification": "webhook receiver",
+      "signal": "Resend provider callback, fixed URL",
+      "outcome": "left"
+    },
+    {
+      "name": "sales-report",
+      "classification": "cron target",
+      "signal": "x-cron-secret header + internal_config cron secret",
+      "outcome": "left"
+    },
+    {
+      "name": "send-marketing-email",
+      "classification": "unknown",
+      "signal": "no internal call sites found",
+      "outcome": "left"
+    },
+    {
+      "name": "send-transactional-email",
+      "classification": "shared email infra",
+      "signal": "imports _shared mailer/templates also used by cron functions that must stay; EMAIL_INTERNAL_SECRET server-to-server callers",
+      "outcome": "left"
+    },
+    {
+      "name": "seo-meta",
+      "classification": "unknown",
+      "signal": "no internal call sites \u2014 URL treated as load-bearing",
+      "outcome": "left"
+    },
+    {
+      "name": "seo-sitemap",
+      "classification": "unknown",
+      "signal": "no internal call sites \u2014 URL treated as load-bearing",
+      "outcome": "left"
+    },
+    {
+      "name": "seo-structured-data",
+      "classification": "unknown",
+      "signal": "no internal call sites \u2014 URL treated as load-bearing",
+      "outcome": "left"
+    },
+    {
+      "name": "site-health-check",
+      "classification": "cron target",
+      "signal": "scheduled daily 5am ET via pg_cron",
+      "outcome": "left"
+    },
+    {
+      "name": "unsubscribe",
+      "classification": "fixed-URL receiver",
+      "signal": "RFC 8058 List-Unsubscribe URLs baked into sent emails reference this function",
+      "outcome": "left"
+    }
+  ]
+}

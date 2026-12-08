@@ -1,0 +1,1 @@
+DELETE FROM public.reviews WHERE id = '7f897b50-5738-4ecd-8f2e-bd6d8851a7b1';
